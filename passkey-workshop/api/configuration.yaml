@@ -1,0 +1,8 @@
+# Configuration used to automatically generate a java spring-boot application
+# The primary goal of the items below is to place the automatically generated
+# classes and objects into a folder specific to the com.yubicolabs package
+
+artifactId: com.yubicolabs.bank_app
+groupId: com.yubicolabs
+modelPackage: com.yubicolabs.bank_app.models.api
+apiPackage: com.yubicolabs.bank_app.api

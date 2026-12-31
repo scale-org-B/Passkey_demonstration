@@ -1,0 +1,17 @@
+# Git-Verzeichnis
+.git
+.gitignore
+
+# Abhängigkeiten, die im Container neu installiert werden
+node_modules
+
+# Lokale Build-Artefakte
+dist
+build
+
+# Docker-spezifische Dateien
+Dockerfile
+.dockerignore
+
+# Lokale Umgebungsvariablen
+.env*
